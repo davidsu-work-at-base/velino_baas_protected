@@ -10,6 +10,7 @@ import { AskAssistant } from "@/seeds/AskAssistant";
 import { Testimonials } from "@/seeds/Testimonials";
 import { VipPerks } from "@/seeds/VipPerks";
 import { WelcomeBanner } from "@/seeds/WelcomeBanner";
+import HeroLogo from "@/components/HeroLogo";
 
 const Task = base44.entities.Task;
 
@@ -58,6 +59,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-orange-50/30">
+      <HeroLogo />
       <div className="max-w-lg mx-auto px-6 py-16">
         {/* Header */}
         <div className="text-center mb-12">
