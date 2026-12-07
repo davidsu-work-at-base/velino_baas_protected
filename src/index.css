@@ -35,3 +35,20 @@
     @apply bg-background text-foreground antialiased;
   }
 }
+
+:root {
+    --theme-background-background-1: 210.000000 40.000000% 98.039216%;
+    --theme-background-background-2: 0.000000 0.000000% 100.000000%;
+    --theme-background-background-3: 33.333333 100.000000% 96.470588%;
+    --theme-foreground-background-1: 222.222222 47.368421% 11.176471%;
+    --theme-foreground-text-1: 222.222222 47.368421% 11.176471%;
+    --theme-muted-foreground-text-1: 215.384615 16.317992% 46.862745%;
+    --theme-border-border-1: 214.285714 31.818182% 91.372549%;
+    --theme-primary-foreground-background-1: 217.241379 32.584270% 17.450980%;
+    --theme-muted-foreground-text-2: 215.000000 20.224719% 65.098039%;
+    --theme-border-border-2: 210.000000 40.000000% 96.078431%;
+    --theme-border-border-3: 212.727273 26.829268% 83.921569%;
+    --theme-destructive-text-1: 0.000000 84.236453% 60.196078%;
+    --theme-destructive-foreground-background-1: 0.000000 85.714286% 97.254902%;
+    --theme-muted-foreground-text-3: 215.294118 19.318182% 34.509804%;
+}
