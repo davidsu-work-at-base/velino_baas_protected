@@ -6,13 +6,13 @@ const LOGO_URL =
 
 export default function HeroLogo() {
   return (
-    <section className="flex h-[100svh] min-h-[520px] w-full flex-col items-center justify-center bg-white px-6">
+    <section className="flex h-[100svh] min-h-[520px] w-full flex-col items-center justify-center bg-[hsl(var(--theme-background-background-2))] px-6">
       <img
         src={LOGO_URL}
         alt="Velino"
         className="max-h-[52vh] w-auto max-w-[86vw] object-contain"
       />
-      <div className="mt-10 flex flex-col items-center gap-2 text-slate-400">
+      <div className="mt-10 flex flex-col items-center gap-2 text-[hsl(var(--theme-muted-foreground-text-2))]">
         <span className="text-[11px] font-medium uppercase tracking-[0.28em]">
           Scroll to manage your tasks
         </span>
